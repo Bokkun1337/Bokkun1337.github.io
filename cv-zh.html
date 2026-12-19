@@ -1,11 +1,77 @@
 <!doctype html>
-<html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="计算天体物理与恒星演化 · Mitsuki Kubo · The University of Tokyo"><title>学术简历 | Mitsuki Kubo</title><link rel="icon" href="./mark.svg" type="image/svg+xml"><link rel="stylesheet" href="./style.css?v=9"><script src="./site.js" defer></script></head>
+<html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="计算天体物理与恒星演化 · Mitsuki Kubo · The University of Tokyo"><title>学术简历 | Mitsuki Kubo</title><link rel="icon" href="./mark.svg" type="image/svg+xml"><link rel="stylesheet" href="./style.css?v=11"><script src="./site.js" defer></script></head>
 <body class="cv-page"><a class="skip" href="#main">跳到正文</a>
 <header class="shell"><a class="brand" href="./zh.html">久保 光希</a><nav aria-label="站内导航"><a href="research-zh.html">研究</a><a href="talks-zh.html">学术报告</a><a href="experience-zh.html">经历</a><a href="cv-zh.html" aria-current="page">CV</a><a href="zh.html#contact">联系</a></nav><nav class="lang" aria-label="Language"><a href="cv.html" hreflang="en" lang="en">EN</a><a href="cv-ja.html" hreflang="ja" lang="ja">日本語</a><a href="cv-zh.html" hreflang="zh" lang="zh" aria-current="page">中文</a></nav></header>
-<main class="shell" id="main"><p class="breadcrumb"><a href="zh.html">← 首页</a></p>
-<section class="band"><h1 class="page-title">学术简历</h1><div class="actions"><a class="primary" href="Mitsuki-Kubo-CV.pdf" download>下载简历 ↓</a><span>英文 PDF · 2 页</span></div></section>
-<section class="band"><h2>教育经历</h2><ul class="entries">
-<li><span class="date">2026–至今</span><div><b>东京大学</b>综合文化研究科硕士课程 · 驹场超新星研究组</div></li>
-<li><span class="date">2022–2026</span><div><b>明治大学</b>理工学部物理学专业</div></li>
-</ul></section></main>
+<main class="shell" id="main"><p class="breadcrumb"><a href="zh.html">← 首页</a></p><div class="cv-lead"><div><h1 class="page-title">学术简历</h1><p>久保 光希 / Mitsuki Kubo</p></div><a href="Mitsuki-Kubo-CV.pdf?view=11">打开 PDF 版 ↗</a></div><div class="cv-document" lang="en"><section class="cv-section"><h2>Profile</h2><p>Master's student at the University of Tokyo with research experience in astrophysics, nuclear reaction rates, stellar evolution, neutrino modeling, and scientific computing. Experienced in numerical simulation, GPU programming, and large-scale data analysis, as well as industry R&amp;D, educational operations, and student support.</p></section>
+<section class="cv-section"><h2>Education</h2><article class="cv-entry"><div class="cv-entry-head"><h3>The University of Tokyo</h3><span>Tokyo, Japan</span></div>
+<p class="cv-entry-sub"><em>M.S. in Astrophysics, Graduate School of Arts and Sciences</em> <span>Apr. 2026 – Expected Mar. 2028</span></p>
+<ul>
+<li>Research areas: astrophysics and nuclear physics, including massive-star evolution, nucleosynthesis, core-collapse supernovae, pre-supernova neutrinos, and computational hydrodynamics.</li>
+</ul>
+</article>
+<article class="cv-entry"><div class="cv-entry-head"><h3>Meiji University</h3><span>Kanagawa, Japan</span></div>
+<p class="cv-entry-sub"><em>B.S. in Physics, School of Science and Technology</em> <span>Apr. 2022 – Mar. 2026</span></p>
+<ul>
+<li>Final GPA: 3.42; ranked 5th in cohort.</li>
+<li>Undergraduate thesis: constraints on the <sup>12</sup>C(α,γ)<sup>16</sup>O reaction rate using stellar-evolution calculations and elemental abundances in an oxygen-rich supernova remnant.</li>
+</ul>
+</article></section>
+<section class="cv-section"><h2>Research Experience</h2><article class="cv-entry"><div class="cv-entry-head"><h3>Pre-supernova Neutrino Modeling</h3><span>2026 – Present</span></div>
+<p class="cv-entry-sub"><em>Graduate Research Project, The University of Tokyo</em></p>
+<ul>
+<li>Develop a reduced multi-zone model of pre-supernova stellar cores to infer thermodynamic conditions from neutrino signals.</li>
+<li>Implement tabulated equations of state, weak-interaction rates, thermal-neutrino energy losses, and dynamical contraction in Python and C++.</li>
+<li>Study density, temperature, entropy, and electron-fraction evolution toward core collapse, with the goal of connecting stellar interiors to detector-level observables.</li>
+</ul>
+</article>
+<article class="cv-entry"><div class="cv-entry-head"><h3>Constraining <sup>12</sup>C(α,γ)<sup>16</sup>O with G292.0+1.8</h3><span>2025 – 2026</span></div>
+<p class="cv-entry-sub"><em>Undergraduate Research Project, Meiji University</em></p>
+<ul>
+<li>Investigated constraints on the reaction rate using MESA stellar-evolution models and X-ray abundance measurements of the oxygen-rich supernova remnant G292.0+1.8.</li>
+<li>Customized Fortran-based stellar-evolution code, performed reaction-rate parameter studies, and compared mass-integrated elemental abundance ratios with observations.</li>
+<li>Analyzed simulation data using Python and MATLAB; examined sensitivity of O-rich and Si/O abundance patterns to shell structure and burning-shell interactions.</li>
+</ul>
+</article>
+<article class="cv-entry"><div class="cv-entry-head"><h3>GPU-accelerated 2D Stellar Hydrodynamics</h3><span>2026 – Present</span></div>
+<p class="cv-entry-sub"><em>Independent / Collaborative Computational Project</em></p>
+<ul>
+<li>Develop a CUDA C++ framework for two-dimensional axisymmetric stellar-interior fluid simulations.</li>
+<li>Work toward coupling hydrodynamics, self-gravity, stellar background models, and diffusion-based mixing on GPU architectures; validate numerical behavior and use LLM-supported workflows for implementation and debugging.</li>
+</ul>
+</article></section>
+<section class="cv-section"><h2>Presentations</h2><ul>
+<li>Oral presentation, “Implications for the <sup>12</sup>C(α,γ)<sup>16</sup>O Reaction Rate from G292.0+1.8,” <em>Illuminating the Cosmos: Chemical Elements in Stars, Planets, Nebulae, and Transient Extra-galactic Events</em>, Heidelberg, Germany, Nov. 11, 2026.</li>
+<li>Oral presentation, “Observational Constraints on the <sup>12</sup>C(α,γ)<sup>16</sup>O Reaction Rate from the Oxygen-Rich Supernova Remnant G292.0+1.8,” <em>2026 Autumn Annual Meeting of the Astronomical Society of Japan</em>, Okayama University of Science, Okayama, Japan, Sep. 10, 2026.</li>
+<li>Presentation, <em>Astronomy Summer School for Young Scientists 2026</em>, 2026.</li>
+<li>Poster presentation, “Observational Constraints on the <sup>12</sup>C(α,γ)<sup>16</sup>O Reaction Rate from Oxygen-Rich Supernova Remnant G292.0+1.8,” <em>Supernova Remnants and Their Friends in the XRISM Era</em>, Tokyo, Japan, Oct. 1, 2025.</li>
+</ul></section>
+<section class="cv-section"><h2>Publications &amp; Manuscripts</h2><p><strong>Kubo, M.</strong>, coauthors, “Observational Constraints on the <sup>12</sup>C(α,γ)<sup>16</sup>O Reaction Rate from the Oxygen-Rich Supernova Remnant G292.0+1.8.” Manuscript in preparation for <em>The Astrophysical Journal</em>; draft under revision with coauthors.</p></section>
+<section class="cv-section"><h2>Professional Experience</h2><article class="cv-entry"><div class="cv-entry-head"><h3>Sony Semiconductor Solutions Corporation</h3><span>Aug. 24 – Sep. 4, 2026</span></div>
+<p class="cv-entry-sub"><em>R&amp;D Internship, Imaging &amp; Sensing Optics</em></p>
+<ul>
+<li>Developed a Python-based physical simulation tool for optical design and analysis of image-sensor technologies.</li>
+<li>Applied wave-optics modeling to a color-splitting design problem based on optical phase control, within the scope permitted for external disclosure; presented results to the R&amp;D team.</li>
+</ul>
+</article>
+<article class="cv-entry"><div class="cv-entry-head"><h3>Recruit Co., Ltd.</h3><span>Apr. 2023 – Present</span></div>
+<p class="cv-entry-sub"><em>Operations and Learning Support Staff</em></p>
+<ul>
+<li>Managed a high-school self-study room and supported student interviews, study plans, events, staff training, and educational initiatives.</li>
+<li>Proposed and implemented improvements to operational rules, communication materials, and learning-support programs; analyzed engagement and outcomes to guide planning.</li>
+</ul>
+</article></section>
+<section class="cv-section"><h2>Teaching &amp; Mentoring</h2><article class="cv-entry"><div class="cv-entry-head"><h3>Academic Tutor / Instructor</h3></div>
+<ul>
+<li>Taught mathematics, physics, and Japanese for university entrance preparation in individual and group lessons; prepared teaching materials and supported technical reading and problem solving.</li>
+</ul>
+</article>
+<article class="cv-entry"><div class="cv-entry-head"><h3>Exam Preparation Instructor, University Admissions</h3></div>
+<ul>
+<li>Designed and taught in Chinese a six-session, three-hour-per-session graduate entrance preparation program, including analyses of research papers, past examination questions, and model answers.</li>
+</ul>
+</article></section>
+<section class="cv-section"><h2>Skills &amp; Languages</h2><p><strong>Programming:</strong> Python, C++, Fortran, CUDA C/C++, MATLAB, R.</p>
+<p><strong>Scientific computing:</strong> MESA, stellar evolution, nucleosynthesis, neutrino physics, hydrodynamics, wave optics, numerical simulation, parameter studies, validation, data analysis, and visualization.</p>
+<p><strong>Tools:</strong> Git, Linux / WSL2, LaTeX, Jupyter, scientific Python ecosystem, CUDA, AMGX, GPU-accelerated numerical methods.</p>
+<p><strong>Languages:</strong> Japanese: native; Chinese: professional / fluent working proficiency; English: professional working proficiency, TOEFL iBT 104.</p></section></div></main>
 <footer class="shell footer"><span>© 久保 光希</span><a href="#main">↑ TOP</a></footer></body></html>
