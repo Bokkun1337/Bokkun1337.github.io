@@ -173,3 +173,14 @@ nav a[aria-current="page"]{color:var(--ink);font-weight:700}
 .cv-entry-head h3{font-size:1.06rem}
 .cv-entry-head span,.cv-entry-sub{color:var(--muted);font-size:.9rem}
 @media(max-width:37rem){.cv-document{font-size:.94rem}.cv-entry-head,.cv-entry-sub{flex-direction:column;align-items:flex-start}.cv-section{padding-block:1rem}}
+
+/* The home masthead gets out of the way of the two research links. */
+.homepage .hero{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);align-items:center;gap:1.15rem clamp(1.6rem,5vw,4rem);padding-block:clamp(1.75rem,5vw,3.4rem)}
+.homepage .hero h1{font-size:clamp(2.6rem,5vw,4rem);letter-spacing:-.035em;line-height:1;margin:0 0 .8rem}
+.homepage .hero h1 span{font-size:.88rem;margin-top:.55rem}
+.hero-affiliation,.hero-intro>p{font-size:.95rem;color:var(--muted)}
+.hero-affiliation{line-height:1.6}
+.hero-intro>p{line-height:1.8;color:var(--ink)}
+.hero-links{display:flex;gap:.65rem 1.15rem;flex-wrap:wrap;font-size:.88rem;margin-top:.65rem}
+.homepage .selected-work{padding-top:1.5rem}
+@media(max-width:43rem){.homepage .hero{grid-template-columns:1fr;gap:1rem}.homepage .hero h1{font-size:clamp(2.35rem,10vw,3.25rem)}}
