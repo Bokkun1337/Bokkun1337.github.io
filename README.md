@@ -1,6 +1,5 @@
 # Mitsuki Kubo · academic homepage
 
-Static GitHub Pages site. The English, Japanese, and Chinese editions are in `index.html`, `ja.html`, and `zh.html`. They share `style.css` and `site.js`. The website works without JavaScript; the interactive research workflow becomes a series of plain paragraphs.
+GitHub Pages publishes this static site from the root of `main`. The home pages are `index.html`, `ja.html`, and `zh.html`. Each language has separate Research, Talks, and Experience pages. The shared stylesheet is `style.css`; the small research explorer uses `site.js`.
 
-Preview with `python3 -m http.server 8000` from the repository root. GitHub Pages publishes from the root of `main`.
-
+Preview locally with `python3 -m http.server 8000` from the repository root. The public CV is compiled from the provided LaTeX with the contact line reduced to the city. See the Research page for the Chandra image credits.

@@ -128,3 +128,8 @@ h2{font-size:clamp(1.85rem,4.3vw,3rem)}
 .xray-gallery figcaption,.photo-credit{font-size:.83rem;color:var(--muted)}
 .xray-gallery figcaption{margin-top:.35rem}
 @media(max-width:36rem){.xray-gallery{grid-template-columns:1fr}}
+
+.breadcrumb{margin:1.25rem 0 .55rem;font-size:.91rem}
+.page-title{font-size:clamp(2.15rem,5vw,3.8rem);margin:.45rem 0 0}
+nav a[aria-current="page"]{color:var(--ink);font-weight:700}
+.breadcrumb+.band{border-top:0;padding-top:1.2rem}
