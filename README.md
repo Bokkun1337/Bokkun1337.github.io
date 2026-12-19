@@ -1,9 +1,7 @@
-# Mitsuki Kubo — personal site
+# Mitsuki Kubo · academic homepage
 
-Plain HTML and CSS, with no build step, tracking, or external assets. Edit index.html for content and style.css for the design.
+Static GitHub Pages site. The English, Japanese, and Chinese editions are in `index.html`, `ja.html`, and `zh.html`. They share `style.css` and `site.js`. The website works without JavaScript; the interactive research workflow becomes a series of plain paragraphs.
 
-Preview from this directory: `python3 -m http.server 8000`, then open http://localhost:8000.
+Preview with `python3 -m http.server 8000` from the repository root. GitHub Pages publishes from the root of `main`.
 
-## GitHub Pages
-
-For a user site at https://bokkun1337.github.io/, use a public repository named `Bokkun1337.github.io` under `Bokkun1337`. Commit the files in this directory at the repository root, including `.nojekyll`. In **Settings → Pages**, select **Deploy from a branch**, then **main** and **/(root)**. Save and verify the published URL after deployment. If deploying as a project site instead, the local asset links are relative and also work under a repository path.
+The remnant illustration is schematic, not a telescope image or a simulation result.
