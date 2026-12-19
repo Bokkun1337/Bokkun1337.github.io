@@ -142,6 +142,7 @@ nav a[aria-current="page"]{color:var(--ink);font-weight:700}
 .observation img{display:block;width:100%;height:auto}
 .observation figcaption,.results-gallery figcaption{font-size:.79rem;line-height:1.55;color:var(--muted);margin-top:.4rem}
 .research-figures{grid-column:1/-1;border-top:1px solid var(--line);padding-top:.7rem}
+.research-figures h3{font-size:1.15rem;}
 .results-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin-top:.5rem}
 .results-gallery img{display:block;width:100%;height:auto}
 @media(max-width:37rem){.featured-research,.results-gallery{grid-template-columns:1fr}.observation{max-width:15rem}.research-stage{margin:0 .45rem}}
