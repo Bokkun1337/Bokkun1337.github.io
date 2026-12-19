@@ -4,4 +4,3 @@ Static GitHub Pages site. The English, Japanese, and Chinese editions are in `in
 
 Preview with `python3 -m http.server 8000` from the repository root. GitHub Pages publishes from the root of `main`.
 
-The remnant illustration is schematic, not a telescope image or a simulation result.

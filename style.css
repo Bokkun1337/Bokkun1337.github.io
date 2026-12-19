@@ -98,3 +98,25 @@ nav.lang a[aria-current]{color:var(--ink);border-bottom-color:var(--ink)}
 @media(max-width:36rem){h1{font-size:clamp(2.6rem,12vw,4.6rem)}header{gap:.45rem .7rem}header .brand{flex-basis:100%}}
 
 .auxiliary{margin-top:1rem}
+
+/* Text-first profile. */
+:root{--base:#fcfbf8;--surface:#fcfbf8;--ink:#252825;--muted:#505951;--line:#d9ddd5;--peach:#536455;--mint:#315d47;--lav:#505951}
+.shell{width:min(calc(100% - 3.5rem),57rem)}
+.hero{display:block;padding:clamp(2.5rem,7vw,5.25rem) 0 clamp(1.8rem,4vw,2.65rem)}
+.hero-copy{max-width:46rem}
+h1{font-size:clamp(2.65rem,7.2vw,5.25rem);line-height:1.05;letter-spacing:-.04em}
+h1 span{font-size:1rem;letter-spacing:.06em}
+.hero-copy .profile-skills{border:0;padding:0;font-size:.8rem}
+.hero-copy .lede{max-width:none}
+.actions .primary,.actions .primary:hover{background:none;padding:0;color:var(--mint);text-decoration:underline}
+.index a,.index a:hover{background:none;border:0;border-top:1px solid var(--line);border-radius:0;padding:.7rem .15rem}
+.index{padding-bottom:1.8rem}
+.project-grid{gap:0 1.6rem}
+.project{border:0;border-top:1px solid var(--line);border-radius:0;padding:1rem 0 1.3rem}
+.project .tag{color:var(--peach)}
+.band{padding:clamp(1.9rem,4vw,3.4rem) 0}
+h2{font-size:clamp(1.85rem,4.3vw,3rem)}
+.explorer{background:none;border:1px solid var(--line);border-radius:.25rem;padding:1rem}
+.controls button{color:var(--ink);background:transparent;border-color:var(--line)}
+.controls button[aria-pressed=true]{background:#edf1e9;border-color:var(--mint)}
+@media(max-width:36rem){.shell{width:calc(100% - 2rem)}h1{font-size:clamp(2.55rem,11vw,4.6rem)}}
